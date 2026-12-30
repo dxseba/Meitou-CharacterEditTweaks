@@ -1,0 +1,37 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Hair Colour"
+msgstr "Цвет волос"
+
+msgid "Hair Saturation"
+msgstr "Насыщенность цвета волос"
+
+msgid "Hair Brightness"
+msgstr "Яркость волос"
+
+msgid "Body Bulk"
+msgstr "Толстяк тела"
+
+msgid "Character Edit Tweaks"
+msgstr "Оригинальное название: Edit Tweaks"
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "Undo"
+msgstr "Развивать"
+
+msgid "Redo"
+msgstr "Реда"
+
+msgid "Cam -"
+msgstr "Кэм."
+
+msgid "Muscularity"
+msgstr "Мускулатура"
+
+msgid "override"
+msgstr "заменить"

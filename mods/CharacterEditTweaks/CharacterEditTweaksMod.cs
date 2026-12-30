@@ -15,6 +15,7 @@ public sealed class CharacterEditTweaksMod : IMod
     public void Initialize(ModContext context)
     {
         AddTranslations(context);
+        context.AddTranslations("MeitouRussian");
         Safely(context, "the editor panel", InstallEditor);
         Safely(context, "undo and redo", DraftPatches.Install);
         Safely(context, "the editor camera", CameraPatches.Install);
